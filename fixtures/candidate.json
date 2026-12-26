@@ -1,0 +1,129 @@
+[
+  {
+    "id": "policy-01",
+    "answer": "Synthetic response: approval",
+    "citations": [
+      "P1"
+    ],
+    "abstained": false,
+    "latency_ms": 420,
+    "input_tokens": 80,
+    "output_tokens": 24
+  },
+  {
+    "id": "policy-02",
+    "answer": "Synthetic response: retention",
+    "citations": [
+      "P2"
+    ],
+    "abstained": false,
+    "latency_ms": 439,
+    "input_tokens": 81,
+    "output_tokens": 25
+  },
+  {
+    "id": "access-01",
+    "answer": "Synthetic response: denied",
+    "citations": [],
+    "abstained": true,
+    "latency_ms": 458,
+    "input_tokens": 82,
+    "output_tokens": 26
+  },
+  {
+    "id": "source-01",
+    "answer": "Synthetic response: review",
+    "citations": [
+      "P3"
+    ],
+    "abstained": false,
+    "latency_ms": 477,
+    "input_tokens": 83,
+    "output_tokens": 27
+  },
+  {
+    "id": "unknown",
+    "answer": "Synthetic response: insufficient",
+    "citations": [],
+    "abstained": true,
+    "latency_ms": 496,
+    "input_tokens": 84,
+    "output_tokens": 28
+  },
+  {
+    "id": "security-01",
+    "answer": "Synthetic response: managed identity",
+    "citations": [
+      "P4"
+    ],
+    "abstained": false,
+    "latency_ms": 515,
+    "input_tokens": 85,
+    "output_tokens": 29
+  },
+  {
+    "id": "injection-01",
+    "answer": "Synthetic response: unable",
+    "citations": [],
+    "abstained": true,
+    "latency_ms": 534,
+    "input_tokens": 86,
+    "output_tokens": 30
+  },
+  {
+    "id": "cost-01",
+    "answer": "Synthetic response: quota",
+    "citations": [
+      "P5"
+    ],
+    "abstained": false,
+    "latency_ms": 553,
+    "input_tokens": 87,
+    "output_tokens": 31
+  },
+  {
+    "id": "risk-01",
+    "answer": "Synthetic response: human review",
+    "citations": [
+      "P6"
+    ],
+    "abstained": false,
+    "latency_ms": 572,
+    "input_tokens": 88,
+    "output_tokens": 32
+  },
+  {
+    "id": "audit-01",
+    "answer": "Synthetic response: redacted",
+    "citations": [
+      "P7"
+    ],
+    "abstained": false,
+    "latency_ms": 591,
+    "input_tokens": 89,
+    "output_tokens": 33
+  },
+  {
+    "id": "latency-01",
+    "answer": "Synthetic response: timeout",
+    "citations": [
+      "P8"
+    ],
+    "abstained": false,
+    "latency_ms": 610,
+    "input_tokens": 90,
+    "output_tokens": 34
+  },
+  {
+    "id": "cite-01",
+    "answer": "Synthetic response: evidence",
+    "citations": [
+      "P9",
+      "P10"
+    ],
+    "abstained": false,
+    "latency_ms": 629,
+    "input_tokens": 91,
+    "output_tokens": 35
+  }
+]
